@@ -19,8 +19,8 @@ export default function Document() {
             gtag('config', 'G-TMZ5D1VQVD');
           `}
         </Script>
-        <meta content="Jeffrey Carl Faden's personal website." name="Description" />
-        <meta content="Jeffrey Carl Faden" name="author" />
+        <meta content="Jeffrey Faden's personal website." name="Description" />
+        <meta content="Jeffrey Faden" name="author" />
         <meta
           content="JeffreyATW, web development, front-end, blog, links"
           name="Keywords"
@@ -44,7 +44,7 @@ export default function Document() {
         <meta property="og:title" content="JeffreyATW" />
         <meta
           property="og:description"
-          content="Jeffrey Carl Faden's personal website."
+          content="Jeffrey Faden's personal website."
         />
         <meta property="og:image" content="https://jeffreyatw.com/og-image.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
