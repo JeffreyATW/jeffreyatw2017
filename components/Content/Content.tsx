@@ -108,8 +108,7 @@ export default function Content({ currentSection, setSection }: { currentSection
             <div className="Content__text">
               <p>
                 <span>
-                  You can’t make an impression if you can’t describe what you’re doing.
-                  That’s why I care about imparting the things I’ve learned onto others.
+                  I care about imparting the things I’ve learned onto others.
                   For years, I taught a{' '}
                   <a href="https://www.noisebridge.net/wiki/Front-end_Web_Development">
                     free web development class at Noisebridge Hackerspace
